@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "@breezystack/lamejs": "1.2.7",
+    "pdfkit": "^0.15.0"
+  }
+}
